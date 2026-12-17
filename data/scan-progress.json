@@ -3,14 +3,14 @@
   "next": 1000000,
   "total": 1000000,
   "completed": true,
-  "startedAt": 1797510379129,
-  "updatedAt": 1797514491519,
-  "completedAt": 1797514491519,
+  "startedAt": 1797544106058,
+  "updatedAt": 1797548796256,
+  "completedAt": 1797548796256,
   "counts": {
-    "available": 904026,
-    "registered": 95974,
+    "available": 903985,
+    "registered": 96015,
     "unknown": 0,
-    "expiring": 1,
+    "expiring": 0,
     "expired": 0,
     "confirmed": 0
   }
