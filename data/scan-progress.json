@@ -1,13 +1,13 @@
 {
   "tld": "xyz",
-  "next": 100000,
+  "next": 200000,
   "total": 1000000,
   "completed": false,
   "startedAt": 1797698043410,
-  "updatedAt": 1797698457052,
+  "updatedAt": 1797698893655,
   "completedAt": null,
   "counts": {
-    "available": 97342,
+    "available": 197342,
     "registered": 2658,
     "unknown": 0,
     "expiring": 0,
