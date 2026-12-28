@@ -3,7 +3,7 @@
 基于 [蓝玉科技](https://id.lanyul.com/) 数据源的身份证号码真伪核验与信息查询工具。纯前端实现，零依赖，可直接部署为静态站点。
 
 [![GitHub Pages](https://github.com/tanle-mtr/id-card-checker/actions/workflows/pages.yml/badge.svg)](https://github.com/tanle-mtr/id-card-checker/actions/workflows/pages.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](./LICENSE)
 
 ## 在线使用
 
